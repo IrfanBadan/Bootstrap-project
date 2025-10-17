@@ -1,0 +1,9 @@
+@media(min-width:768px){
+    .news-input{
+        width: 50%;
+        max-width: 500px;
+    }
+}
+.hello:hover{
+    color: white;
+}
